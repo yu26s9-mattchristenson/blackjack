@@ -1,4 +1,4 @@
-package com.pluralsight;
+package com.pluralsight.entities;
 
 public class Card {
     private String suit;
